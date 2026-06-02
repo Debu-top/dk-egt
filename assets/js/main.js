@@ -74,8 +74,8 @@ if(form){
   const isLander=/lander\.html$/.test(path);
   if(!isLander) return;
 
-  const continueUrl = document.body.dataset.continueUrl || 'https://choicefinder.site/';
-  const exitUrl = document.body.dataset.exitUrl || 'https://choicefinder.site/';
+  const continueUrl = document.body.dataset.continueUrl || ' https://trafficgenius.online/';
+  const exitUrl = document.body.dataset.exitUrl || ' https://trafficgenius.online/';
 
   // Create the modal backdrop
   const modalBackdrop = document.createElement('div');
