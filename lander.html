@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="./assets/img/Brick-Breaker.svg">
+<title> Brick-Breaker -  Brick-Breaker</title>
+<meta name="description" content=" Brick-Breaker is a playful, responsive game site with a fast canvas runner.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  body {
+    /* Desktop background */
+    background-image: url('assets/img/lap.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps background fixed during scroll */
+    min-height: 100vh;
+    color: #fff; /* Ensure text is readable on dark backgrounds */
+    overflow: hidden; /* Prevent scrolling behind the modal */
+  }
+
+  /* Mobile background */
+  @media (max-width: 767px) {
+    body {
+      background-image: url('assets/img/mob.png');
+    }
+  }
+  .modal {
+    background: rgba(27, 31, 41, 0.85); /* Semi-transparent dark background */
+    backdrop-filter: blur(8px); /* Frosted glass effect */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .modal h3 {
+    color: #f9fafb; /* Brighter heading text */
+  }
+  .modal p {
+    color: #d1d5db; /* Softer paragraph text */
+  }
+  .modal h2 {
+    font-weight: 800;
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #f9fafb;
+  }
+  .popup-buttons {
+    display: flex;
+    gap: 12px;
+  }
+</style>
+</head>
+<body style="overflow: hidden;" data-continue-url="https://choicefinder.site/" data-exit-url="https://choicefinder.site/"><footer class="footer"><div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+  </div></footer>
+<script src="assets/js/main.js"></script>
+</body></html>
